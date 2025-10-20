@@ -72,6 +72,7 @@
     <module>tests</module>
     <module>native-io</module>
     <module>testtools</module>
+      <module>just-test</module>
   </modules>
   <mailingLists>
     <mailingList>
